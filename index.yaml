@@ -1069,6 +1069,17 @@ entries:
     urls:
     - edgetron-image-default-3.5.0.tgz
     version: 3.5.0
+  kaas-document:
+  - apiVersion: v2
+    appVersion: 3.5.0
+    created: "2026-12-01T12:14:32.808043089Z"
+    description: A Helm chart for the Petasus Kubernetes console user guide
+    digest: cf1fc9d2c6c8137d953756230ae1f8903576ac8a7b33a5f928f76786535826d0
+    name: kaas-document
+    type: application
+    urls:
+    - kaas-document-3.5.0.tgz
+    version: 3.5.0
   kubeeye:
   - apiVersion: v2
     appVersion: v1.0.0
@@ -1801,4 +1812,4 @@ entries:
     urls:
     - virtvnc-3.5.0.tgz
     version: 3.5.0
-generated: "2026-12-01T07:35:12.453174612Z"
+generated: "2026-12-01T12:14:32.807651067Z"
