@@ -1161,6 +1161,25 @@ entries:
     version: 2.7.0
   nvsentinel-capi-remediator:
   - apiVersion: v2
+    appVersion: v0.3.1-rc.0
+    created: "2026-12-01T07:30:13.279629092Z"
+    description: Turns NVSentinel GPU health signals from Cluster API workload clusters
+      into Machine remediation on the management cluster.
+    digest: 99dda28869b413deea0f13f16f0e13de47a61c05cdd1e1dfecd3aac7ab90ce67
+    home: https://github.com/petasus-ai/nvsentinel-capi-remediator
+    keywords:
+    - nvsentinel
+    - cluster-api
+    - gpu
+    - remediation
+    name: nvsentinel-capi-remediator
+    sources:
+    - https://github.com/petasus-ai/nvsentinel-capi-remediator
+    type: application
+    urls:
+    - nvsentinel-capi-remediator-0.3.1-rc.0.tgz
+    version: 0.3.1-rc.0
+  - apiVersion: v2
     appVersion: v0.3.0
     created: "2026-11-02T08:43:55.789955959Z"
     description: Turns NVSentinel GPU health signals from Cluster API workload clusters
@@ -1766,4 +1785,4 @@ entries:
     urls:
     - virtvnc-3.5.0.tgz
     version: 3.5.0
-generated: "2026-12-01T07:28:38.001124432Z"
+generated: "2026-12-01T07:30:13.279072291Z"
