@@ -510,6 +510,20 @@ entries:
     version: 2025.8.4-petasus.1
   dra-driver-sriov:
   - annotations:
+      petasus.io/revision: ef615f25cbb6f13511ab5e26f94da815f4b63c55
+    apiVersion: v2
+    appVersion: v3.6.0-rc.0
+    created: "2026-12-01T07:23:40.341567116Z"
+    description: Helm chart for a Dynamic Resource Allocation (DRA) resource driver
+      for SR-IOV devices
+    digest: 7acc89f51b18a9bf41c5d19d19be40c3a540edfcab471c2ca161777689409bf8
+    kubeVersion: '>=1.34.0-0'
+    name: dra-driver-sriov
+    type: application
+    urls:
+    - dra-driver-sriov-3.6.0-rc.0.tgz
+    version: 3.6.0-rc.0
+  - annotations:
       petasus.io/revision: 2ca177ec0575da09e845d7e6e407b0ab24a4bd2f
     apiVersion: v2
     appVersion: v3.5.1
@@ -552,6 +566,32 @@ entries:
     - dra-driver-sriov-0.1.0.tgz
     version: 0.1.0
   dra-driver-xpu:
+  - annotations:
+      petasus.io/revision: 6abcb314556042c9b6420ef5c1130e136694ad8b
+    apiVersion: v2
+    appVersion: v0.2.1-rc.0
+    created: "2026-12-01T07:23:40.342056245Z"
+    description: Vendor-neutral DRA driver exposing VFIO passthrough and mediated
+      devices to KubeVirt VMs
+    digest: 79272793c6def9043d00b0eb5e6132b5d9d88001fe1114ae481f9af2a5690c99
+    home: https://github.com/petasus-ai/dra-driver-xpu
+    keywords:
+    - dra
+    - kubevirt
+    - vfio
+    - gpu
+    - passthrough
+    kubeVersion: '>=1.35.0-0'
+    maintainers:
+    - email: pyguni@gmail.com
+      name: Jian Li
+    name: dra-driver-xpu
+    sources:
+    - https://github.com/petasus-ai/dra-driver-xpu
+    type: application
+    urls:
+    - dra-driver-xpu-0.2.1-rc.0.tgz
+    version: 0.2.1-rc.0
   - annotations:
       petasus.io/revision: 2bb4e0580d0abcca48f87c943d95a2efd8a3c351
     apiVersion: v2
@@ -1680,4 +1720,4 @@ entries:
     urls:
     - virtvnc-3.5.0.tgz
     version: 3.5.0
-generated: "2026-12-01T07:02:55.073787472Z"
+generated: "2026-12-01T07:23:40.340997392Z"
