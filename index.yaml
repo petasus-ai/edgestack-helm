@@ -1189,6 +1189,20 @@ entries:
     urls:
     - petasus-document-3.5.0-rc.1.tgz
     version: 3.5.0-rc.1
+  petasus-kaas-keycloak:
+  - annotations:
+      petasus.io/revision: 2cdaefe6a4350ad05a79bf328365847a68f76531
+    apiVersion: v2
+    appVersion: v3.6.0-rc.0
+    created: "2026-12-01T06:42:13.864633314Z"
+    description: The login service of a Petasus KaaS cluster's console (Keycloak,
+      its PostgreSQL and the realm petasus)
+    digest: a436908f7617c4b9a3b4b808cfc53c6956dc89990cb5a0d2c99751e876696c5f
+    name: petasus-kaas-keycloak
+    type: application
+    urls:
+    - petasus-kaas-keycloak-3.6.0-rc.0.tgz
+    version: 3.6.0-rc.0
   petasus-kaas-kubesphere:
   - annotations:
       petasus.io/revision: 2cdaefe6a4350ad05a79bf328365847a68f76531
@@ -1243,6 +1257,26 @@ entries:
     - petasus-kaas-kubesphere-3.5.1.tgz
     version: 3.5.1
   petasus-kaas-logging:
+  - annotations:
+      petasus.io/revision: 2cdaefe6a4350ad05a79bf328365847a68f76531
+    apiVersion: v2
+    appVersion: v3.6.0-rc.0
+    created: "2026-12-01T06:42:13.879997663Z"
+    dependencies:
+    - name: opensearch
+      repository: ""
+      version: 3.9.0
+    - name: fluent-operator
+      repository: ""
+      version: 4.4.0
+    description: The log store of a Petasus KaaS cluster's KubeSphere (OpenSearch,
+      fluent-operator and the pipeline that fills it)
+    digest: a8ba7f941117cf9f85fe9ccf6dfeee019a5e09d3ca654c93b99449680f0ddd9e
+    name: petasus-kaas-logging
+    type: application
+    urls:
+    - petasus-kaas-logging-3.6.0-rc.0.tgz
+    version: 3.6.0-rc.0
   - annotations:
       petasus.io/revision: aa748caa1551f7084540625a45eb92cfcba17d7c
     apiVersion: v2
@@ -1572,4 +1606,4 @@ entries:
     urls:
     - virtvnc-3.5.0.tgz
     version: 3.5.0
-generated: "2026-12-01T06:41:55.096131425Z"
+generated: "2026-12-01T06:42:13.860499215Z"
