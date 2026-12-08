@@ -581,6 +581,32 @@ entries:
     version: 0.1.0
   dra-driver-xpu:
   - annotations:
+      petasus.io/revision: ab96df116636ff6b395ca4e489edfc42251a2ed0
+    apiVersion: v2
+    appVersion: v0.2.2
+    created: "2026-12-08T07:14:10.96892916Z"
+    description: Vendor-neutral DRA driver exposing VFIO passthrough and mediated
+      devices to KubeVirt VMs
+    digest: e7f9f8d0dc790bf9327291d54c3cd2cb02bf60f6ccc179d04d9f7b7b0e49be62
+    home: https://github.com/petasus-ai/dra-driver-xpu
+    keywords:
+    - dra
+    - kubevirt
+    - vfio
+    - gpu
+    - passthrough
+    kubeVersion: '>=1.35.0-0'
+    maintainers:
+    - email: pyguni@gmail.com
+      name: Jian Li
+    name: dra-driver-xpu
+    sources:
+    - https://github.com/petasus-ai/dra-driver-xpu
+    type: application
+    urls:
+    - dra-driver-xpu-0.2.2.tgz
+    version: 0.2.2
+  - annotations:
       petasus.io/revision: 6abcb314556042c9b6420ef5c1130e136694ad8b
     apiVersion: v2
     appVersion: v0.2.1
@@ -1489,6 +1515,21 @@ entries:
     urls:
     - petasus-document-3.5.0-rc.1.tgz
     version: 3.5.0-rc.1
+  petasus-kaas-catalog:
+  - annotations:
+      petasus.io/revision: 3560e7b73eac1250f4c0e7567fedf154c2a4f342
+    apiVersion: v2
+    appVersion: v0.1.0
+    created: "2026-12-08T07:14:10.969172835Z"
+    description: The App Catalog of a Petasus KaaS cluster (built-in apps and stack
+      templates)
+    digest: 89562b2c2767a4d00115e9d0189cc4f076d3746859118deaaefa735cf5e3998e
+    kubeVersion: '>=1.30.0-0'
+    name: petasus-kaas-catalog
+    type: application
+    urls:
+    - petasus-kaas-catalog-0.1.0.tgz
+    version: 0.1.0
   petasus-kaas-gitops:
   - annotations:
       petasus.io/revision: 2cff6076b22cc6a2feab70095e49db2d5b472e46
@@ -2073,4 +2114,4 @@ entries:
     urls:
     - virtvnc-3.5.0.tgz
     version: 3.5.0
-generated: "2026-12-08T07:08:54.93269001Z"
+generated: "2026-12-08T07:14:10.968280917Z"
