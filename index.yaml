@@ -1641,6 +1641,19 @@ entries:
   - annotations:
       petasus.io/revision: b87c8ecd5706ec8b0e43b29ee5fa0e16a77c396f
     apiVersion: v2
+    appVersion: v3.6.0
+    created: "2026-12-08T07:01:56.027210656Z"
+    description: KubeSphere core (ks-apiserver, ks-controller-manager, ks-console)
+      for the Petasus hub
+    digest: b4c0353fb2bc238598ecf046f11fe48a220ba7e113f486efe9dd331d23c125fa
+    name: petasus-kubesphere
+    type: application
+    urls:
+    - petasus-kubesphere-3.6.0.tgz
+    version: 3.6.0
+  - annotations:
+      petasus.io/revision: b87c8ecd5706ec8b0e43b29ee5fa0e16a77c396f
+    apiVersion: v2
     appVersion: v3.6.0-rc.0
     created: "2026-12-01T07:26:27.312557143Z"
     description: KubeSphere core (ks-apiserver, ks-controller-manager, ks-console)
@@ -1983,4 +1996,4 @@ entries:
     urls:
     - virtvnc-3.5.0.tgz
     version: 3.5.0
-generated: "2026-12-08T06:58:49.771228064Z"
+generated: "2026-12-08T07:01:56.025826408Z"
