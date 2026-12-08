@@ -1094,18 +1094,6 @@ entries:
   - annotations:
       petasus.io/revision: ca8b20e1f8ffefab64fc3cf97b966703d98746e2
     apiVersion: v2
-    appVersion: v3.6.0
-    created: "2026-12-08T04:18:22.666634576Z"
-    description: A Helm chart for the Petasus Kubernetes console user guide
-    digest: 24b662512aba8dc91c573896e3652c7006534d76ae2e87ca8672bec49437e78c
-    name: kaas-document
-    type: application
-    urls:
-    - kaas-document-3.6.0.tgz
-    version: 3.6.0
-  - annotations:
-      petasus.io/revision: ca8b20e1f8ffefab64fc3cf97b966703d98746e2
-    apiVersion: v2
     appVersion: v3.6.0-rc.0
     created: "2026-12-02T09:37:43.352029628Z"
     description: A Helm chart for the Petasus Kubernetes console user guide
