@@ -1369,6 +1369,23 @@ entries:
     version: 3.5.0-rc.1
   petasus-kaas-gitops:
   - annotations:
+      petasus.io/revision: 2cff6076b22cc6a2feab70095e49db2d5b472e46
+    apiVersion: v2
+    appVersion: v3.6.0-rc.1
+    created: "2026-12-08T00:44:41.013710483Z"
+    dependencies:
+    - name: argo-cd
+      repository: ""
+      version: 10.20.0
+    description: The GitOps engine of a Petasus KaaS cluster's KubeSphere (Argo CD,
+      its UI hidden, driven by ks-apiserver)
+    digest: b13b7e302d14490ae54edad98231d2c1116ae23c36bbdfc68445b4b20a550499
+    name: petasus-kaas-gitops
+    type: application
+    urls:
+    - petasus-kaas-gitops-3.6.0-rc.1.tgz
+    version: 3.6.0-rc.1
+  - annotations:
       petasus.io/revision: 2cdaefe6a4350ad05a79bf328365847a68f76531
     apiVersion: v2
     appVersion: v3.6.0-rc.0
@@ -1878,4 +1895,4 @@ entries:
     urls:
     - virtvnc-3.5.0.tgz
     version: 3.5.0
-generated: "2026-12-08T00:44:31.455997807Z"
+generated: "2026-12-08T00:44:40.993636165Z"
