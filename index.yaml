@@ -1769,6 +1769,22 @@ entries:
       edgetron: 957941f6
       petasus.io/revision: 30f792b7f4fc967c0bcaf3fffb0eac6ff1a26640
     apiVersion: v2
+    appVersion: v0.1.0
+    created: "2026-12-08T07:08:54.933254955Z"
+    description: The Petasus MCP server, through which AI agents work with Petasus
+      as the signed-in user
+    digest: 168bb17be5e5a04b969c2fa97b7be28b335a6877676ae269087dc26ac8f96cc3
+    name: petasus-mcp
+    sources:
+    - https://gitlab.tde.sktelecom.com/PETASUS/mcp-server
+    type: application
+    urls:
+    - petasus-mcp-0.1.0.tgz
+    version: 0.1.0
+  - annotations:
+      edgetron: 957941f6
+      petasus.io/revision: 30f792b7f4fc967c0bcaf3fffb0eac6ff1a26640
+    apiVersion: v2
     appVersion: v0.1.0-rc.2
     created: "2026-12-01T07:35:12.453707332Z"
     description: The Petasus MCP server, through which AI agents work with Petasus
@@ -2057,4 +2073,4 @@ entries:
     urls:
     - virtvnc-3.5.0.tgz
     version: 3.5.0
-generated: "2026-12-08T07:06:43.894060158Z"
+generated: "2026-12-08T07:08:54.93269001Z"
