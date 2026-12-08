@@ -512,6 +512,20 @@ entries:
   - annotations:
       petasus.io/revision: ef615f25cbb6f13511ab5e26f94da815f4b63c55
     apiVersion: v2
+    appVersion: v3.6.0
+    created: "2026-12-08T06:58:49.771786597Z"
+    description: Helm chart for a Dynamic Resource Allocation (DRA) resource driver
+      for SR-IOV devices
+    digest: 08add8b19941a33c4180e03129099400d4a464465e84dc3b486dfafa53394848
+    kubeVersion: '>=1.34.0-0'
+    name: dra-driver-sriov
+    type: application
+    urls:
+    - dra-driver-sriov-3.6.0.tgz
+    version: 3.6.0
+  - annotations:
+      petasus.io/revision: ef615f25cbb6f13511ab5e26f94da815f4b63c55
+    apiVersion: v2
     appVersion: v3.6.0-rc.0
     created: "2026-12-01T07:23:40.341567116Z"
     description: Helm chart for a Dynamic Resource Allocation (DRA) resource driver
@@ -566,6 +580,32 @@ entries:
     - dra-driver-sriov-0.1.0.tgz
     version: 0.1.0
   dra-driver-xpu:
+  - annotations:
+      petasus.io/revision: 6abcb314556042c9b6420ef5c1130e136694ad8b
+    apiVersion: v2
+    appVersion: v0.2.1
+    created: "2026-12-08T06:58:49.772268939Z"
+    description: Vendor-neutral DRA driver exposing VFIO passthrough and mediated
+      devices to KubeVirt VMs
+    digest: 8fab420e564f621eb7c04df41aac35a8ec343eafd56a128f8cb1617cf22be10e
+    home: https://github.com/petasus-ai/dra-driver-xpu
+    keywords:
+    - dra
+    - kubevirt
+    - vfio
+    - gpu
+    - passthrough
+    kubeVersion: '>=1.35.0-0'
+    maintainers:
+    - email: pyguni@gmail.com
+      name: Jian Li
+    name: dra-driver-xpu
+    sources:
+    - https://github.com/petasus-ai/dra-driver-xpu
+    type: application
+    urls:
+    - dra-driver-xpu-0.2.1.tgz
+    version: 0.2.1
   - annotations:
       petasus.io/revision: 6abcb314556042c9b6420ef5c1130e136694ad8b
     apiVersion: v2
@@ -984,6 +1024,27 @@ entries:
     - edgetron-crd-3.5.0.tgz
     version: 3.5.0
   edgetron-crd-default:
+  - annotations:
+      category: Infrastructure
+      petasus.io/revision: 46c4bc650bc1e6446964f14cae4dbefa7ba6dd15
+    apiVersion: v1
+    appVersion: v3.6.0
+    created: "2026-12-08T06:58:49.772464051Z"
+    description: A Helm chart for edgetron CRD default deployment
+    digest: 4ccc39263a67fb7c0c84e59bc6fd9cd691e207ac91c726cdcbf4a829acde2015
+    keywords:
+    - mec
+    - kubevirt
+    - provision
+    maintainers:
+    - email: gunine@sk.com
+      name: Jian Li
+    name: edgetron-crd-default
+    sources:
+    - https://github.com/edgestack/edgetron
+    urls:
+    - edgetron-crd-default-3.6.0.tgz
+    version: 3.6.0
   - annotations:
       category: Infrastructure
       petasus.io/revision: a61abf6850b2007f60935573d5a6595ff52edf28
@@ -1922,4 +1983,4 @@ entries:
     urls:
     - virtvnc-3.5.0.tgz
     version: 3.5.0
-generated: "2026-12-08T04:18:22.6662559Z"
+generated: "2026-12-08T06:58:49.771228064Z"
