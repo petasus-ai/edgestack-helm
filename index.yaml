@@ -1579,6 +1579,19 @@ entries:
     version: 3.6.0-rc.0
   petasus-kaas-keycloak:
   - annotations:
+      petasus.io/revision: ca775e5d4cf4e8917bfe65466cfa96f16062c0d0
+    apiVersion: v2
+    appVersion: v3.6.0
+    created: "2026-12-10T03:08:35.364897406Z"
+    description: The login service of a Petasus KaaS cluster's console (Keycloak,
+      its PostgreSQL and the realm petasus)
+    digest: 879120c31f1a423423c6496c4f86f1df9d352d8193035b7f40bcbae23f4b9c99
+    name: petasus-kaas-keycloak
+    type: application
+    urls:
+    - petasus-kaas-keycloak-3.6.0.tgz
+    version: 3.6.0
+  - annotations:
       petasus.io/revision: 2cff6076b22cc6a2feab70095e49db2d5b472e46
     apiVersion: v2
     appVersion: v3.6.0-rc.1
@@ -1605,6 +1618,19 @@ entries:
     - petasus-kaas-keycloak-3.6.0-rc.0.tgz
     version: 3.6.0-rc.0
   petasus-kaas-kubesphere:
+  - annotations:
+      petasus.io/revision: ca775e5d4cf4e8917bfe65466cfa96f16062c0d0
+    apiVersion: v2
+    appVersion: v3.6.0
+    created: "2026-12-10T03:08:35.370855458Z"
+    description: KubeSphere core (ks-apiserver, ks-controller-manager, ks-console)
+      for a Petasus KaaS cluster
+    digest: 3398028fd1d84d94dc26cd8ad532f09f41d6431d26193c8610fa21d06df48d71
+    name: petasus-kaas-kubesphere
+    type: application
+    urls:
+    - petasus-kaas-kubesphere-3.6.0.tgz
+    version: 3.6.0
   - annotations:
       petasus.io/revision: 2cff6076b22cc6a2feab70095e49db2d5b472e46
     apiVersion: v2
@@ -2152,4 +2178,4 @@ entries:
     urls:
     - virtvnc-3.5.0.tgz
     version: 3.5.0
-generated: "2026-12-10T01:21:13.334095031Z"
+generated: "2026-12-10T03:08:35.360836414Z"
