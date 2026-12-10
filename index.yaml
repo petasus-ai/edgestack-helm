@@ -1544,6 +1544,23 @@ entries:
     version: 0.1.0
   petasus-kaas-gitops:
   - annotations:
+      petasus.io/revision: ca775e5d4cf4e8917bfe65466cfa96f16062c0d0
+    apiVersion: v2
+    appVersion: v3.6.0
+    created: "2026-12-10T03:09:02.611832466Z"
+    dependencies:
+    - name: argo-cd
+      repository: ""
+      version: 10.20.0
+    description: The GitOps engine of a Petasus KaaS cluster's KubeSphere (Argo CD,
+      its UI hidden, driven by ks-apiserver)
+    digest: ef7338cfdaf41ee4c08d7afe78f72f9b10a7772793b695df9754dc7048253a96
+    name: petasus-kaas-gitops
+    type: application
+    urls:
+    - petasus-kaas-gitops-3.6.0.tgz
+    version: 3.6.0
+  - annotations:
       petasus.io/revision: 2cff6076b22cc6a2feab70095e49db2d5b472e46
     apiVersion: v2
     appVersion: v3.6.0-rc.1
@@ -1697,6 +1714,26 @@ entries:
     - petasus-kaas-kubesphere-3.5.1.tgz
     version: 3.5.1
   petasus-kaas-logging:
+  - annotations:
+      petasus.io/revision: ca775e5d4cf4e8917bfe65466cfa96f16062c0d0
+    apiVersion: v2
+    appVersion: v3.6.0
+    created: "2026-12-10T03:09:02.625584918Z"
+    dependencies:
+    - name: opensearch
+      repository: ""
+      version: 3.9.0
+    - name: fluent-operator
+      repository: ""
+      version: 4.4.0
+    description: The log store of a Petasus KaaS cluster's KubeSphere (OpenSearch,
+      fluent-operator and the pipeline that fills it)
+    digest: 2f0fba091e7d1b58182251e0283522b82209d15a9cb43a9d67e43f381c23446c
+    name: petasus-kaas-logging
+    type: application
+    urls:
+    - petasus-kaas-logging-3.6.0.tgz
+    version: 3.6.0
   - annotations:
       petasus.io/revision: 2cff6076b22cc6a2feab70095e49db2d5b472e46
     apiVersion: v2
@@ -2178,4 +2215,4 @@ entries:
     urls:
     - virtvnc-3.5.0.tgz
     version: 3.5.0
-generated: "2026-12-10T03:08:35.360836414Z"
+generated: "2026-12-10T03:09:02.593161257Z"
