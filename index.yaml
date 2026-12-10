@@ -1994,6 +1994,20 @@ entries:
     - petasus-resource-manager-3.5.0-cilium.tgz
     version: 3.5.0-cilium
   - annotations:
+      petasus.io/revision: 84156537c2d33df80c1f6a750d9ec2765f170381
+    apiVersion: v2
+    appVersion: v2.16.0
+    created: "2026-12-10T03:14:40.976061984Z"
+    description: A Helm chart for Petasus Resource Manager
+    digest: e327d8a7302cce25053051ba542b70b5a228866f3258e2ff49a5047cc4d05213
+    name: petasus-resource-manager
+    sources:
+    - https://github.com/petasus-ai/petasus-resource-manager
+    type: application
+    urls:
+    - petasus-resource-manager-2.16.0.tgz
+    version: 2.16.0
+  - annotations:
       petasus.io/revision: 44b626f7df7613d38b4a63a3882c8f115f0121a2
     apiVersion: v2
     appVersion: v2.16.0-rc.1
@@ -2227,4 +2241,4 @@ entries:
     urls:
     - virtvnc-3.5.0.tgz
     version: 3.5.0
-generated: "2026-12-10T03:09:34.514217069Z"
+generated: "2026-12-10T03:14:40.975491997Z"
