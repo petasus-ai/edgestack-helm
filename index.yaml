@@ -1522,6 +1522,18 @@ entries:
     version: 0.1.0-rc.1
   petasus-document:
   - annotations:
+      petasus.io/revision: 2a620bdfc2448f21bcc3f28f1457bc6a9d74a82a
+    apiVersion: v2
+    appVersion: v3.6.3-rc.5
+    created: "2026-12-12T03:55:41.398794971Z"
+    description: A Helm chart for the Petasus AI Cloud console user guide
+    digest: 2656d9ca2a1592e514da6b1e3ff5f62d9db879653e8d777dad177a50429ec09d
+    name: petasus-document
+    type: application
+    urls:
+    - petasus-document-3.6.3-rc.5.tgz
+    version: 3.6.3-rc.5
+  - annotations:
       petasus.io/revision: ca6ce076e45c7c91651ba7fded6c84baeda6f045
     apiVersion: v2
     appVersion: v3.6.3-rc.4
@@ -2333,4 +2345,4 @@ entries:
     urls:
     - virtvnc-3.5.0.tgz
     version: 3.5.0
-generated: "2026-12-11T17:01:28.569909255Z"
+generated: "2026-12-12T03:55:41.39838784Z"
