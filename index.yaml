@@ -1263,6 +1263,18 @@ entries:
     version: 3.5.0
   kaas-document:
   - annotations:
+      petasus.io/revision: e74fc4df3cc7c275cdfab204702c5b43bf1f130b
+    apiVersion: v2
+    appVersion: v3.6.1-rc.0
+    created: "2026-12-12T12:55:25.010671047Z"
+    description: A Helm chart for the Petasus Kubernetes console user guide
+    digest: 65cbbc3631bd85c1514b3de836596ae6a7db87a4eaa3f30cf055dbc4de6e4bf3
+    name: kaas-document
+    type: application
+    urls:
+    - kaas-document-3.6.1-rc.0.tgz
+    version: 3.6.1-rc.0
+  - annotations:
       petasus.io/revision: 9e6558c13034bb8baae7f715f5016a60c2b230f1
     apiVersion: v2
     appVersion: v3.6.0
@@ -2357,4 +2369,4 @@ entries:
     urls:
     - virtvnc-3.5.0.tgz
     version: 3.5.0
-generated: "2026-12-12T09:31:56.976118459Z"
+generated: "2026-12-12T12:55:25.010330391Z"
