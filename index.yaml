@@ -581,6 +581,32 @@ entries:
     version: 0.1.0
   dra-driver-xpu:
   - annotations:
+      petasus.io/revision: e2a8b3aef45b59e89eb447ed4a3236cf650ad617
+    apiVersion: v2
+    appVersion: v0.2.3
+    created: "2026-12-21T14:00:30.543934033Z"
+    description: Vendor-neutral DRA driver exposing VFIO passthrough and mediated
+      devices to KubeVirt VMs
+    digest: f75f532e5deab0598dcbfb5c07baa202621cb36b7692b1dc5d18c5b81d203cff
+    home: https://github.com/petasus-ai/dra-driver-xpu
+    keywords:
+    - dra
+    - kubevirt
+    - vfio
+    - gpu
+    - passthrough
+    kubeVersion: '>=1.35.0-0'
+    maintainers:
+    - email: pyguni@gmail.com
+      name: Jian Li
+    name: dra-driver-xpu
+    sources:
+    - https://github.com/petasus-ai/dra-driver-xpu
+    type: application
+    urls:
+    - dra-driver-xpu-0.2.3.tgz
+    version: 0.2.3
+  - annotations:
       petasus.io/revision: ab96df116636ff6b395ca4e489edfc42251a2ed0
     apiVersion: v2
     appVersion: v0.2.2
@@ -2731,4 +2757,4 @@ entries:
     urls:
     - virtvnc-3.5.0.tgz
     version: 3.5.0
-generated: "2026-12-21T09:01:38.33448339Z"
+generated: "2026-12-21T14:00:30.543283357Z"
