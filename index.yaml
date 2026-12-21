@@ -734,6 +734,27 @@ entries:
     version: 3.5.0
   - annotations:
       category: Infrastructure
+      petasus.io/revision: ed2d06869e4d5d898b25b5914ba00b01136f7c03
+    apiVersion: v2
+    appVersion: v1.2.1
+    created: "2026-12-21T09:01:38.334980819Z"
+    description: A Helm chart for dyal backend deployment
+    digest: 2fd778fc325f255e601724aa49f0789274724c75caac0e2e3a4945553799756a
+    keywords:
+    - AI
+    - infiniband
+    - clustering
+    maintainers:
+    - email: gunine@sk.com
+      name: Jian Li
+    name: dyal
+    sources:
+    - https://gitlab.tde.sktelecom.com/PETASUS/dyal-backend
+    urls:
+    - dyal-1.2.1.tgz
+    version: 1.2.1
+  - annotations:
+      category: Infrastructure
       petasus.io/revision: 15068b4aaeff859e00484aedc17c5903511ffa04
     apiVersion: v2
     appVersion: v1.2.0
@@ -2710,4 +2731,4 @@ entries:
     urls:
     - virtvnc-3.5.0.tgz
     version: 3.5.0
-generated: "2026-12-18T13:09:29.502670415Z"
+generated: "2026-12-21T09:01:38.33448339Z"
