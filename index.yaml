@@ -39,7 +39,7 @@ entries:
       petasus.io/revision: 80962693d9b57a0677a2db738e15b3fecc80258c
     apiVersion: v2
     appVersion: 2026.8.5
-    created: "2026-12-22T05:10:18.02521662Z"
+    created: "2026-12-22T05:18:52.171745447Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -86,7 +86,7 @@ entries:
       petasus.io/revision: af95477b0fed961be29ee6ab299d0b369c8134ef
     apiVersion: v2
     appVersion: dev
-    created: "2026-12-22T05:10:18.025629666Z"
+    created: "2026-12-22T05:18:52.172284771Z"
     description: Helm chart for a Dynamic Resource Allocation (DRA) resource driver
       for SR-IOV devices
     digest: 262a3d6432b93d82d8184c1516e22dab27e1b920aa7243b45163a623200e4b54
@@ -101,7 +101,7 @@ entries:
       petasus.io/revision: 5136d009e03a433b842a903874d26dcbe031e9c9
     apiVersion: v2
     appVersion: dev
-    created: "2026-12-22T05:10:18.026077753Z"
+    created: "2026-12-22T05:18:52.172914363Z"
     description: Vendor-neutral DRA driver exposing VFIO passthrough and mediated
       devices to KubeVirt VMs
     digest: b9c0467dc23fb48ca227450af9ddd0fe03fddcf8cc097571669087c29248e314
@@ -129,7 +129,7 @@ entries:
       petasus.io/revision: 15068b4aaeff859e00484aedc17c5903511ffa04
     apiVersion: v2
     appVersion: dev
-    created: "2026-12-22T05:10:18.026250254Z"
+    created: "2026-12-22T05:18:52.173171642Z"
     description: A Helm chart for dyal backend deployment
     digest: 8e59ce5b2aa776b33c23d3eb17bb6f62bc80be2828bd1e62ad35ca7b5e3a29ae
     keywords:
@@ -151,7 +151,7 @@ entries:
       petasus.io/revision: 0e8e93e4c74694208c5776cfd3087f6883bc585b
     apiVersion: v1
     appVersion: dev
-    created: "2026-12-22T05:10:18.026977862Z"
+    created: "2026-12-22T05:18:52.174866079Z"
     description: A Helm chart for edgetron deployment
     digest: 1510a19cab0f3aa01a83f1962f7d67004c3713b8a74c330092935a2d005fd3a1
     keywords:
@@ -173,7 +173,7 @@ entries:
       petasus.io/revision: de9403103e4a2aaa27b6bf0050843adaffe62062
     apiVersion: v1
     appVersion: dev
-    created: "2026-12-22T05:10:18.027183581Z"
+    created: "2026-12-22T05:18:52.175208596Z"
     description: A Helm chart for edgetron CRD deployment
     digest: ed97c3dd7346b02a6fd93d379d82ad52afc959c0a9a429a7a05b45c18c2e3206
     keywords:
@@ -195,7 +195,7 @@ entries:
       petasus.io/revision: 46c4bc650bc1e6446964f14cae4dbefa7ba6dd15
     apiVersion: v1
     appVersion: dev
-    created: "2026-12-22T05:10:18.02752122Z"
+    created: "2026-12-22T05:18:52.175486073Z"
     description: A Helm chart for edgetron CRD default deployment
     digest: b932a5ddf4171a4908ebe521c360100abcd82ae600c219fc8228efa04ec71487
     keywords:
@@ -217,7 +217,7 @@ entries:
       petasus.io/revision: c2f7c11bb50e88df323c3bcdecd091cf434bd738
     apiVersion: v1
     appVersion: dev
-    created: "2026-12-22T05:10:18.027946298Z"
+    created: "2026-12-22T05:18:52.175827829Z"
     description: A Helm chart for edgetron image default deployment
     digest: e12701097303b89b9b8f4d9d6c6c2794961a2f679a3ca75b6c186d1241b1d42b
     keywords:
@@ -238,7 +238,7 @@ entries:
       petasus.io/revision: 508ab6028d611230015d7dc233aa3db499d6421e
     apiVersion: v2
     appVersion: dev
-    created: "2026-12-22T05:10:18.028424392Z"
+    created: "2026-12-22T05:18:52.176088885Z"
     description: A Helm chart for the Petasus Kubernetes console user guide
     digest: 86901365ecb215e2f7011f5480aa9dcb2e48dd91aadfb503128e22d9838ca13b
     name: kaas-document
@@ -252,7 +252,7 @@ entries:
       petasus.io/revision: 7cdda1779bcf519d389a395af132a9cb213f9407
     apiVersion: v1
     appVersion: dev
-    created: "2026-12-22T05:10:18.029834756Z"
+    created: "2026-12-22T05:18:52.177790262Z"
     dependencies:
     - name: helm-toolkit
       repository: http://localhost:8879/charts
@@ -279,7 +279,7 @@ entries:
       petasus.io/revision: 1fd943bc52834994c5a441f4990f0108ad0ab461
     apiVersion: v2
     appVersion: dev
-    created: "2026-12-22T05:10:18.030053415Z"
+    created: "2026-12-22T05:18:52.178089289Z"
     description: 'The tenant side of the KubeVirt CSI driver for a cluster whose nodes
       are KubeVirt VMs: the node plugin and a StorageClass whose volumes are DataVolumes
       of the infrastructure cluster, hotplugged into the node VMs. The controller
@@ -300,7 +300,7 @@ entries:
       petasus.io/revision: 77764af480efef7ed3ac9acdbacfa668a144cb4d
     apiVersion: v1
     appVersion: dev
-    created: "2026-12-22T05:10:18.030212848Z"
+    created: "2026-12-22T05:18:52.178302967Z"
     description: A Helm chart for kubevirt-xpu-device-plugin
     digest: 486036517938cd820bcbd8a4aaef70586490f2a5c0dc119d65cab3ce22b44d6f
     maintainers:
@@ -317,7 +317,7 @@ entries:
       petasus.io/revision: 7e258d75bea1f64c6abcf1b433ea475e6b18ddca
     apiVersion: v2
     appVersion: dev
-    created: "2026-12-22T05:10:18.030580133Z"
+    created: "2026-12-22T05:18:52.17868103Z"
     description: Turns NVSentinel GPU health signals from Cluster API workload clusters
       into Machine remediation on the management cluster.
     digest: 776961b7e642236a18d90117b54e8a9574ec99c45cfc95cab9abfb10dab53895
@@ -336,12 +336,12 @@ entries:
     version: 0.0.0-dev
   operation-document:
   - annotations:
-      petasus.io/revision: 22b553488457d85e72e82d25b5657a8dac060d8e
+      petasus.io/revision: 67eb309c0e70730180a9a30596742a68281b6950
     apiVersion: v2
     appVersion: dev
-    created: "2026-12-22T05:10:18.030756255Z"
+    created: "2026-12-22T05:18:52.17893846Z"
     description: A Helm chart for the Petasus AI Cloud operation manual
-    digest: 90934371866b7754269314bf18f0c491a3b2e7f5df78404ea91c279fb5c79051
+    digest: d49df8155e2ada1ca28b37cc9f808af57679811feee5d2bb7d0804c83d636994
     name: operation-document
     type: application
     urls:
@@ -352,7 +352,7 @@ entries:
       petasus.io/revision: 676295ea9f515a1ef00c827e8ca5e87906c3e59e
     apiVersion: v2
     appVersion: dev
-    created: "2026-12-22T05:10:18.030926896Z"
+    created: "2026-12-22T05:18:52.17948095Z"
     description: A Helm chart for the Petasus AI Cloud console user guide
     digest: d39a090a9219e7158fa02876a3b57263ecfde002ad4841fef0cdc2e2b2f93080
     name: petasus-document
@@ -365,7 +365,7 @@ entries:
       petasus.io/revision: 3560e7b73eac1250f4c0e7567fedf154c2a4f342
     apiVersion: v2
     appVersion: dev
-    created: "2026-12-22T05:10:18.03114029Z"
+    created: "2026-12-22T05:18:52.180305124Z"
     description: The App Catalog of a Petasus KaaS cluster (built-in apps and stack
       templates)
     digest: 5c102772920a58a764bde62bba977b098d0b60886e339d763629d8449de642b2
@@ -380,7 +380,7 @@ entries:
       petasus.io/revision: e0bd92484dcb364fe9d511a87e3e9391dcec405c
     apiVersion: v2
     appVersion: dev
-    created: "2026-12-22T05:10:18.044266967Z"
+    created: "2026-12-22T05:18:52.196574532Z"
     dependencies:
     - name: argo-cd
       repository: ""
@@ -398,7 +398,7 @@ entries:
       petasus.io/revision: a91adbd66a30a9f75f26e4f4a5cdde8d467a277b
     apiVersion: v2
     appVersion: dev
-    created: "2026-12-22T05:10:18.047088345Z"
+    created: "2026-12-22T05:18:52.200107268Z"
     description: The login service of a Petasus KaaS cluster's console (Keycloak,
       its PostgreSQL and the realm petasus)
     digest: a7127d7c2731f01dca12ee3e461cd0f3389d6bb7f2efd809705c5436b5ba190f
@@ -412,7 +412,7 @@ entries:
       petasus.io/revision: ed6d1378c01a417a525882973a32985668eb718c
     apiVersion: v2
     appVersion: dev
-    created: "2026-12-22T05:10:18.050587264Z"
+    created: "2026-12-22T05:18:52.20556187Z"
     description: KubeSphere core (ks-apiserver, ks-controller-manager, ks-console)
       for a Petasus KaaS cluster
     digest: 49dda8947b1e40297d1cf31e587f67ef910ee27bccf5adbf87b16f2cf6275ac1
@@ -426,7 +426,7 @@ entries:
       petasus.io/revision: 69f794d6fa0f22b4e8380390f39ac211476e1919
     apiVersion: v2
     appVersion: dev
-    created: "2026-12-22T05:10:18.061408894Z"
+    created: "2026-12-22T05:18:52.21904882Z"
     dependencies:
     - name: opensearch
       repository: ""
@@ -447,7 +447,7 @@ entries:
       petasus.io/revision: a7ace3f5a0c8862cabf229b2a5c90bf174d95965
     apiVersion: v2
     appVersion: dev
-    created: "2026-12-22T05:10:18.062493318Z"
+    created: "2026-12-22T05:18:52.220361654Z"
     description: KubeSphere core (ks-apiserver, ks-controller-manager, ks-console)
       for the Petasus hub
     digest: ec722758f28730c5153d39f55ad019691e0c64b548bcc2149060f98d7d0c1acf
@@ -462,7 +462,7 @@ entries:
       petasus.io/revision: 1548fb9aa1323c2ec0c6a3fb93471194e5f3e1b8
     apiVersion: v2
     appVersion: dev
-    created: "2026-12-22T05:10:18.062865668Z"
+    created: "2026-12-22T05:18:52.220919323Z"
     description: The Petasus MCP server, through which AI agents work with Petasus
       as the signed-in user
     digest: 1b5087abef821ca1968a45e5330a9d746fd871dfda5067c9ede45daf34ccbde5
@@ -478,7 +478,7 @@ entries:
       petasus.io/revision: f991ec911616ed4cd11872c5ee40ecb43af9517b
     apiVersion: v2
     appVersion: dev
-    created: "2026-12-22T05:10:18.063850535Z"
+    created: "2026-12-22T05:18:52.221309078Z"
     description: A Helm chart for Petasus Resource Manager
     digest: fbe80588d9ff6a12ef7615ca2ed143bf173ef20581606d2671800ebef7f164cc
     name: petasus-resource-manager
@@ -493,7 +493,7 @@ entries:
       petasus.io/revision: 9464899826081c28c8949713731fbedc13b7d51d
     apiVersion: v1
     appVersion: dev
-    created: "2026-12-22T05:10:18.064072447Z"
+    created: "2026-12-22T05:18:52.221534778Z"
     description: A Helm chart for VFIO-manager
     digest: d34833fcf7e07159a7d2a1cd451138ecb4ca9268e57fb72a209bd494e03cc686
     maintainers:
@@ -511,7 +511,7 @@ entries:
       petasus.io/revision: 25f864a9e5df45bbc7e743bd0d92f145aec70c9a
     apiVersion: v1
     appVersion: dev
-    created: "2026-12-22T05:10:18.064224966Z"
+    created: "2026-12-22T05:18:52.221828685Z"
     description: A Helm chart for virtvnc deployment
     digest: 5a3d03bfa1d58b94fd18c2a7329b1f8fb5cbede2f3888626472222ee77e9bf58
     home: https://github.com/petasus-ai/kubevirt-novnc
@@ -529,4 +529,4 @@ entries:
     urls:
     - virtvnc-0.0.0-dev.tgz
     version: 0.0.0-dev
-generated: "2026-12-22T05:10:18.018726513Z"
+generated: "2026-12-22T05:18:52.16315644Z"
