@@ -887,6 +887,27 @@ entries:
   edgetron:
   - annotations:
       category: Infrastructure
+      petasus.io/revision: 9512c7690c6547bda3fdd357c18746d7b9f90142
+    apiVersion: v1
+    appVersion: v3.6.9
+    created: "2026-12-29T11:30:23.341870381Z"
+    description: A Helm chart for edgetron deployment
+    digest: eb6caaccfc2d4318549283ea627d3d157b480a5c87001f8eddf0451a7726d283
+    keywords:
+    - mec
+    - cluster api
+    - provision
+    maintainers:
+    - email: gunine@sk.com
+      name: Jian Li
+    name: edgetron
+    sources:
+    - https://github.com/edgestack/edgetron
+    urls:
+    - edgetron-3.6.9.tgz
+    version: 3.6.9
+  - annotations:
+      category: Infrastructure
       petasus.io/revision: 62c590998c2d666df3f38aa4ff1f967b000b2356
     apiVersion: v1
     appVersion: v3.6.8
@@ -2913,4 +2934,4 @@ entries:
     urls:
     - virtvnc-3.5.0.tgz
     version: 3.5.0
-generated: "2026-12-28T04:04:30.519083436Z"
+generated: "2026-12-29T11:30:23.340803673Z"
