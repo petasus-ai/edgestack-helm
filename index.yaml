@@ -2347,6 +2347,29 @@ entries:
     version: 3.5.1
   petasus-kaas-logging:
   - annotations:
+      petasus.io/revision: 7f03c7b69db075cff0ee2e42519c1793d5972aea
+    apiVersion: v2
+    appVersion: v3.6.2-rc.0
+    created: "2027-01-02T13:15:36.758066023Z"
+    dependencies:
+    - name: opensearch
+      repository: ""
+      version: 3.9.0
+    - name: fluent-operator
+      repository: ""
+      version: 4.4.0
+    - name: opensearch-exporter
+      repository: ""
+      version: 3.9.0
+    description: The log store of a Petasus KaaS cluster's KubeSphere (OpenSearch,
+      fluent-operator and the pipeline that fills it)
+    digest: 1086ee973f26b0d50b67925b35bc019a42adc2e9382cfe5bc37d3c4426607ceb
+    name: petasus-kaas-logging
+    type: application
+    urls:
+    - petasus-kaas-logging-3.6.2-rc.0.tgz
+    version: 3.6.2-rc.0
+  - annotations:
       petasus.io/revision: be41a72a814e5937ed3b1a88dbf068c74566511c
     apiVersion: v2
     appVersion: v3.6.1
@@ -3032,4 +3055,4 @@ entries:
     urls:
     - virtvnc-3.5.0.tgz
     version: 3.5.0
-generated: "2027-01-02T12:50:54.813431561Z"
+generated: "2027-01-02T13:15:36.745077861Z"
