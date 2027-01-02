@@ -2090,6 +2090,20 @@ entries:
     version: 3.5.0-rc.1
   petasus-kaas-catalog:
   - annotations:
+      petasus.io/revision: d5599eb9c0d75554c58cd8854995a37d3d561fed
+    apiVersion: v2
+    appVersion: v0.2.1
+    created: "2027-01-02T15:07:09.069809753Z"
+    description: The App Catalog of a Petasus KaaS cluster (built-in apps and stack
+      templates)
+    digest: 4fe3cf39a37a4f1cf34d6eacb8f7dee3585eca89319a0a7b7f0eecfbac1f189b
+    kubeVersion: '>=1.30.0-0'
+    name: petasus-kaas-catalog
+    type: application
+    urls:
+    - petasus-kaas-catalog-0.2.1.tgz
+    version: 0.2.1
+  - annotations:
       petasus.io/revision: b0160fa26a6548b279faf1d117731ade6827a6b1
     apiVersion: v2
     appVersion: v0.2.0
@@ -3112,4 +3126,4 @@ entries:
     urls:
     - virtvnc-3.5.0.tgz
     version: 3.5.0
-generated: "2027-01-02T13:38:20.90202587Z"
+generated: "2027-01-02T15:07:09.069127309Z"
